@@ -31,7 +31,7 @@ This Document will describe the system architecture.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
-- [user manual](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/User-Manual%23User-Manual)
+- [user manual](https://github.com/mazmaz2k/Minimal-balanced-node-separator/wiki/User-Manual%23User-Manual)
 - [[sds]]
 - [[SDS Review Summary]]
 
@@ -44,13 +44,13 @@ This Document will describe the system architecture.
 
 ### Rules Class Diagrams
 
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Rules%20class%20diagram.jpg" width="500" height="350">
+<img src="https://github.com/mazmaz2k/Minimal-balanced-node-separator/blob/master/Rules%20class%20diagram.jpg" width="500" height="350">
 
 ### Rules & graph Class Diagrams
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/class%20diagram%20-Modular-Construction-of-Minimal-Models.jpg" alt="Deployment diagram" width="1000" height="400">
+<img src="https://github.com/mazmaz2k/Minimal-balanced-node-separator/blob/master/class%20diagram%20-Modular-Construction-of-Minimal-Models.jpg" alt="Deployment diagram" width="1000" height="400">
 
 ### Behaviour : Sequence Diagrams
-<img src="https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/blob/master/Sequence-diagram.jpeg" alt="Deployment diagram" width="1000" height="400">
+<img src="https://github.com/mazmaz2k/Minimal-balanced-node-separator/blob/master/Sequence-diagram.jpeg" alt="Deployment diagram" width="1000" height="400">
 
 ### Non-functional Requirements
 * All system’s components are based on Java , as required.
