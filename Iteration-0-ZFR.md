@@ -25,9 +25,10 @@ https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/User-Man
 ### Developer Manual
 https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Developer-Manual#Developer-Manual
 ### SRS - documentation
-https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SRS#srs
+https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SRS
 ### SDS - documentation
-https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/SDS%23sds#sds## Task Management
+https://github.com/mazmaz2k/Minimal-balanced-node-separator/wiki/SDS 
+## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 #### Total Estimation
 The final release date we estimate by 20.06.2018.
@@ -38,9 +39,9 @@ The final release date we estimate by 20.06.2018.
 ## Retrospective
 
 ## version control summary:
-[Git Repository](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models) .
+[Git Repository](https://github.com/mazmaz2k/Minimal-balanced-node-separator) .
 
 ## Meeting Summaries
 [link to meeting summaries](https://calendar.google.com/calendar/embed?src=k9htb14njhtete6mmgvi659at8%40group.calendar.google.com&ctz=Asia%2FJerusalem)
 
-## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/Modular-Construction-of-Minimal-Models/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
+## Next [Iteration 1 - MVP](https://github.com/mazmaz2k/Minimal-balanced-node-separator/wiki/Iteration-1--MVP#Iteration-1---MVP) Planning
